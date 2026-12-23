@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — NG Coaching</title>
+    <meta
+      name="description"
+      content="Privacy Policy and Account & Data Deletion instructions for NG Coaching (com.aksbharadwaj.ngcoaching)."
+    />
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --body: #334155;
+        --muted: #64748b;
+        --gold: #d97706;
+        --green-bg: #ecfdf5;
+        --green: #059669;
+        --code-bg: #f1f5f9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1120;
+          --card: #111827;
+          --border: rgba(255, 255, 255, 0.1);
+          --text: #f8fafc;
+          --body: #cbd5e1;
+          --muted: #94a3b8;
+          --gold: #f59e0b;
+          --green-bg: rgba(16, 185, 129, 0.14);
+          --green: #6ee7b7;
+          --code-bg: rgba(148, 163, 184, 0.15);
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--body);
+        line-height: 1.68;
+        padding: 24px 16px 64px;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; }
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+        flex-wrap: wrap;
+      }
+      .topbar a {
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .topbar a:hover { text-decoration: underline; }
+      article {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px 24px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--green-bg);
+        color: var(--green);
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+        color: var(--text);
+        letter-spacing: -0.4px;
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--muted);
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 22px;
+      }
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 17px;
+        color: var(--text);
+      }
+      p { margin: 0 0 12px; font-size: 14.5px; }
+      ul { margin: 0 0 14px; padding-left: 20px; font-size: 14.5px; }
+      li { margin-bottom: 8px; }
+      code {
+        background: var(--code-bg);
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 12.5px;
+      }
+      .callout {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border-radius: 12px;
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        background: rgba(245, 158, 11, 0.08);
+        font-size: 14px;
+      }
+      footer {
+        margin-top: 24px;
+        text-align: center;
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav class="topbar" aria-label="Legal Navigation">
+        <a href="./index.html">&larr; NG Coaching Legal Home</a>
+        <a href="./terms.html">View Terms &amp; Conditions &rarr;</a>
+      </nav>
+
+      <article>
+        <span class="badge">Zero-Server &bull; Offline-First Privacy</span>
+        <h1>NG Coaching Privacy Policy</h1>
+        <p class="meta">
+          App: <strong>NG Coaching</strong> &bull; Package ID:
+          <code>com.aksbharadwaj.ngcoaching</code> &bull; Effective Date: December 2026
+        </p>
+
+        <h2>1. Zero-Server Local Storage (Your Data Stays With You)</h2>
+        <p>
+          <strong>NG Coaching</strong> is designed with a strict
+          <strong>Zero-Server, Offline-First</strong> architecture. All coaching profiles, batches,
+          student names, parent phone numbers, attendance logs, fee payments, and A4 PDF receipts
+          are stored exclusively on your own device using local WebView/browser storage (IndexedDB).
+          We do <strong>not</strong> operate any central coaching database or backend server, and we
+          never collect, access, sell, or rent your student or financial records.
+        </p>
+
+        <h2>2. Google Sign-In &amp; Private Google Drive Backup (<code>drive.appdata</code>)</h2>
+        <p>
+          Signing in with Google is completely optional (you can use the app in Offline Demo Mode).
+          When you choose to connect your Google Account for cloud backup:
+        </p>
+        <ul>
+          <li>
+            We read only your basic Google account email address and display name to show your
+            connected backup status inside the app.
+          </li>
+          <li>
+            We request only the app-private, non-sensitive
+            <code>https://www.googleapis.com/auth/drive.appdata</code> scope to create, update,
+            read, and delete a single private backup file (<code>coaching_backup_v1.json</code>)
+            inside the hidden <strong>App Data folder</strong> of
+            <strong>your own Google Drive</strong>.
+          </li>
+          <li>
+            NG Coaching <strong>cannot</strong> see, list, read, modify, or delete any of your
+            personal files, photos, or folders in Google Drive.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong>
+          NG Coaching's use and transfer to any other app of information received from Google APIs
+          will adhere to the
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="color: var(--gold); font-weight: 700;"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements.
+        </div>
+
+        <h2>3. Intended Audience &amp; Student Information</h2>
+        <p>
+          NG Coaching is an administrative register tool intended strictly for
+          <strong>adult teachers, tutors, and coaching institute owners (18+)</strong>. It is not
+          directed to children under 13. Any student or parent contact information entered by a
+          teacher remains solely under the teacher's control on their own device and personal Google
+          Drive backup.
+        </p>
+
+        <h2>4. Advertising (Google AdMob)</h2>
+        <p>
+          To keep NG Coaching free with unlimited batches and students, the Android app displays
+          non-intrusive Google AdMob advertisements (adaptive banners, capped interstitials, and
+          optional opt-in rewarded export ads). Google AdMob and its partners may collect device
+          identifiers (such as the Android Advertising ID), coarse device diagnostics, and ad
+          interaction data in accordance with
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="color: var(--gold); font-weight: 600;"
+            >Google's Privacy Policy</a
+          >. You can reset or opt out of personalized ads anytime via
+          <strong>Android Settings &rarr; Google &rarr; Ads</strong>.
+        </p>
+
+        <h2>5. WhatsApp, Phone Dialer, UPI QR &amp; Local Files</h2>
+        <p>
+          Fee reminders, absent alerts, and direct parent calls use standard Android intents / deep
+          links (<code>https://wa.me/...</code>, <code>tel:...</code>) to open your own WhatsApp or
+          Phone app. NG Coaching never sends SMS or WhatsApp messages automatically in the
+          background. Generated A4 Fee Receipts and Students Register PDFs are created locally on
+          your device and shared only when you explicitly tap Share or Download. UPI QR codes simply
+          encode your own UPI ID for standard UPI apps — NG Coaching does not process or store
+          bank/UPI transactions.
+        </p>
+
+        <h2 id="account-deletion">6. Account &amp; Data Deletion (Your Rights)</h2>
+        <p>
+          Because NG Coaching does not store user accounts or coaching data on any developer server,
+          you have 100% direct control to permanently delete all of your data at any time:
+        </p>
+        <ul>
+          <li>
+            <strong>Option A — Inside the NG Coaching App:</strong> Open
+            <strong>Settings &rarr; Delete Account &amp; All Data</strong> (or tap the Bell icon
+            &rarr; Delete Account), type <code>DELETE</code>, and confirm. This permanently deletes
+            <code>coaching_backup_v1.json</code> from your Google Drive App Data folder, revokes the
+            Google OAuth token, and wipes all local IndexedDB records from your device immediately.
+          </li>
+          <li>
+            <strong>Option B — After Uninstalling the App:</strong> Uninstalling NG Coaching removes
+            all local on-device data automatically. To delete any cloud backup and revoke Google
+            access after uninstalling:
+            <ol style="margin-top: 6px; padding-left: 18px;">
+              <li>
+                Open
+                <a
+                  href="https://myaccount.google.com/permissions"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="color: var(--gold); font-weight: 600;"
+                  >Google Account &rarr; Security &rarr; Third-party apps &amp; services</a
+                >
+                and remove <strong>NG Coaching</strong>.
+              </li>
+              <li>
+                Open
+                <a
+                  href="https://drive.google.com/drive/settings"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="color: var(--gold); font-weight: 600;"
+                  >Google Drive &rarr; Settings &rarr; Manage Apps</a
+                >, find <strong>NG Coaching</strong>, and choose
+                <strong>Delete hidden app data</strong>.
+              </li>
+            </ol>
+          </li>
+        </ul>
+
+        <h2>7. Policy Updates &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy as features evolve. Material changes will be reflected
+          by updating the effective date above. For privacy questions or data deletion assistance,
+          please contact us via <strong>Settings &rarr; Help &amp; Support</strong> inside the app
+          or through the developer contact listed on our Google Play Store listing
+          (<code>com.aksbharadwaj.ngcoaching</code>).
+        </p>
+      </article>
+
+      <footer>
+        &copy; 2026 NG Coaching &bull; <a href="./terms.html" style="color: var(--gold);">Terms &amp; Conditions</a>
+      </footer>
+    </main>
+  </body>
+</html>
